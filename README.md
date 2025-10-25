@@ -1,18 +1,95 @@
-# React + Vite
+🚀 Sales Representative Profile Widgets (React & Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a high-fidelity, component-based implementation of a complex profile UI design, replicating the visual and functional requirements for a sales representative's internal profile widgets. It is built using React and styled exclusively with Tailwind CSS.
 
-Currently, two official plugins are available:
+The application demonstrates strong skills in state management, responsive design, and precise UI replication.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 Live Demo and Repository
 
-## React Compiler
+Item
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Link
 
-Note: This will impact Vite dev & build performances.
+Live Site (Netlify)
 
-## Expanding the ESLint configuration
+https://saleskampa.netlify.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+GitHub Repository
+
+[INSERT YOUR GITHUB REPOSITORY LINK HERE]
+
+✨ Key Technical Achievements
+
+The project successfully implements all the intricate features required by the original design:
+
+1. Pixel-Perfect UI Replication
+
+Dark Theme Fidelity: Implemented the exact dark color palette (#1E1E1E background, #252A30 and #1E2227 widget backgrounds) with specific rounded corners and subtle shadow effects.
+
+Responsive Layout: The content area is correctly placed on the right half of the screen on desktop and vertically centered within the viewport.
+
+2. About Me Widget (Tabs.jsx)
+
+Interactive Tabs: Features a functional three-tab system ("About Me," "Experiences," "Recommended") using React state for seamless content switching.
+
+Custom Scrollbar: Integrated specific CSS rules (in index.css) to create a thin, dark, custom scrollbar for the content overflow, matching the design aesthetic.
+
+Styling Details: Tab buttons use conditional styling to display the required gradient/shadow when active.
+
+3. Gallery Widget (GalleryWidget.jsx)
+
+Split-Click Handler (Advanced): Implements a dual-purpose "ADD IMAGE" button:
+
+The + icon simulates opening a file picker.
+
+The ADD IMAGE text adds a new placeholder image to the gallery, correctly pushing the user to the newly added image's page.
+
+Pagination: Functional Next and Previous buttons allow users to browse images in chunks of three, with disabled states handled correctly.
+
+Image Integrity: All image elements enforce a strict square aspect ratio (aspect-square).
+
+🛠️ Technology Stack
+
+Technology
+
+Role
+
+React
+
+Component-based architecture and state management.
+
+Tailwind CSS
+
+Utility-first styling for high-speed, responsive, and aesthetic design implementation.
+
+Lucide React
+
+Lightweight vector icon library for UI elements.
+
+Netlify
+
+CI/CD (Continuous Integration/Continuous Deployment) for automatic hosting.
+
+⚙️ Local Development Setup
+
+To run this project on your local machine:
+
+Clone the Repository:
+
+git clone [YOUR_GITHUB_REPO_URL]
+cd salesforce-profile-app
+
+
+Install Dependencies:
+
+npm install
+# or
+yarn install
+
+
+Start Development Server:
+
+npm run dev
+
+
+The application will be available at http://localhost:5173 (or the port specified in your terminal).
